@@ -1,0 +1,19 @@
+{
+  "name": "copy-audit",
+  "displayName": "Copy Audit",
+  "version": "1.0.0",
+  "description": "Finds generic, AI-sounding website copy, reports the exact lines, and rewrites them with real facts after you approve.",
+  "author": {
+    "name": "Development Aftab"
+  },
+  "license": "MIT",
+  "keywords": [
+    "copywriting",
+    "website",
+    "content-audit",
+    "editing",
+    "marketing"
+  ],
+  "homepage": "https://github.com/development-aftab/ai-content-detection",
+  "repository": "https://github.com/development-aftab/ai-content-detection"
+}

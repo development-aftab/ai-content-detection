@@ -1,0 +1,14 @@
+{
+  "name": "development-aftab",
+  "description": "Claude plugins by Development Aftab",
+  "owner": {
+    "name": "Development Aftab"
+  },
+  "plugins": [
+    {
+      "name": "copy-audit",
+      "source": "./",
+      "description": "Finds generic, AI-sounding website copy, reports the exact lines, and rewrites them with real facts after you approve."
+    }
+  ]
+}
